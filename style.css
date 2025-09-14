@@ -1,0 +1,168 @@
+/* Reset osnovnih stilova */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/* Body i osnovne boje */
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    line-height: 1.6;
+
+    background-color: #f9f9f9;
+
+    color: #333;
+
+}
+
+
+
+/* Header */
+
+header {
+
+    background-color: #4CAF50;
+
+    color: white;
+
+    padding: 20px 0;
+
+    text-align: center;
+
+}
+
+
+
+header h1 {
+
+    font-size: 2em;
+
+    margin-bottom: 5px;
+
+}
+
+
+
+header p {
+
+    font-size: 1.2em;
+
+}
+
+
+
+/* Navigacija */
+
+header nav {
+
+    margin-top: 10px;
+
+}
+
+
+
+header nav a {
+
+    color: white;
+
+    text-decoration: none;
+
+    margin: 0 15px;
+
+    font-weight: bold;
+
+}
+
+
+
+header nav a:hover {
+
+    text-decoration: underline;
+
+}
+
+
+
+/* Sekcije */
+
+section {
+
+    padding: 40px 20px;
+
+    max-width: 800px;
+
+    margin: auto;
+
+}
+
+
+
+section h2 {
+
+    font-size: 1.8em;
+
+    margin-bottom: 20px;
+
+    text-align: center;
+
+    color: #4CAF50;
+
+}
+
+
+
+/* Projekti */
+
+.project {
+
+    background-color: white;
+
+    padding: 20px;
+
+    margin-bottom: 20px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+}
+
+
+
+/* About i Contact */
+
+#about p, #contact p {
+
+    text-align: center;
+
+}
+
+
+
+/* Footer */
+
+footer {
+
+    background-color: #333;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 15px 0;
+
+    margin-top: 40px;
+
+}
+
